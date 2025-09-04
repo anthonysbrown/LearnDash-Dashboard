@@ -1,0 +1,24 @@
+{
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://repo.packagist.org",
+            "options": {
+                "ssl": {
+                    "verify_peer": false,
+                    "allow_self_signed": true,
+                    "cafile": "C:\\xampp\\php\\extras\\ssl\\cacert.pem",
+                    "capath": "C:\\xampp\\php\\extras\\ssl\\cacert.pem"
+                }
+            }
+        }
+    ],
+    "autoload": {
+    "psr-4": {
+        "irisDashboard\\": "includes/"
+    }
+},
+    "require": {
+        "phpoffice/phpspreadsheet": "^3.3"
+    }
+}

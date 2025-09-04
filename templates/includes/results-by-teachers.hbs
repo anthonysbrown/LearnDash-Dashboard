@@ -1,0 +1,77 @@
+<script id="group-users-template" type="text/x-handlebars-template">
+  {{#users as | user |}}
+  <tr data-completed="{{user.status_completed}}" 
+    data-visible="1" 
+    data-not-started="{{user.status_not_started}}" 
+    data-in-progress="{{user.status_in_progress}}" 
+    class="id-data-row" 
+    data-name="{{user.first_name}} {{user.last_name}}" 
+    data-email="{{user.user_email}}">
+    <td>
+      <a href="#" class="id-view-profile" data-id="{{user.ID}}"><strong>{{user.last_name}}, {{user.first_name}}</strong></a>
+      <div class="user-progress">
+        <div class="module-status not-started">
+          <i></i> {{user.status_not_started}}
+        </div>
+        <div class="module-status in-progress">
+          <i></i> {{user.status_in_progress}} 
+        </div>
+        <div class="module-status completed">
+          <i></i> {{user.status_completed}}
+        </div>
+      </div>
+      <a href="#" class="expand-group-data" data-id="{{user.ID}}"><span class="dashicons dashicons-arrow-down-alt2"></span></a>
+    </td>
+  </tr>
+  <tr style="display:none" class="id-data-row-content"  data-name="{{user.first_name}} {{user.last_name}}">
+    <td>
+      <div class="user-modules-item user-modules-{{user.ID}}" style="display:none">
+        <ol>
+          {{#modules as | module |}}
+          <li data-time-spent="{{module.data_time_spent}}" 
+            data-score="{{module.data_score}}" 
+            data-module-status="{{module.status}}" 
+            class="id-dashboard-module-item id-dashboard-data-id-{{module.ID}} {{module.module_type}}" data-module-id="{{module.ID}}">
+            <div class="row">
+              <div class="col-2">
+                <span class="iris-dashboard-status-{{module.status_css_class}}">{{module.status}}</span>
+              </div>
+              <div class="col-7">{{module.title}}</div>
+              <div class="col-3">
+                {{#if module.isCompleted}}
+                  <span class="iris-dashboard-status">
+                    <div class="iris-dashboard-score">
+                      Score: {{quiz.activity.percentage}}% {{#if quiz.fast_finisher}}<i class="bi bi-speedometer"></i>{{/if}}
+                    </div>
+                    <div> 
+                      <strong>Quiz Time:</strong> {{quiz.time_spent}}
+                    </div>
+                    <div>
+                      <strong>Course Time:</strong> {{quiz.course_time_spent}}
+                    </div>
+                    <div>
+                      <strong>Test Started:</strong> {{quiz.posttest_date}}
+                    </div>
+                    <div>
+                      <div class="container p-3">
+                        <a href="#" 
+                          class="btn btn-light id-test-results btn-outline-secondary" 
+                          data-ref-id="{{quiz.activity.statistic_ref_id}}" 
+                          data-id="{{quiz.activity.quiz}}" 
+                          data-user-id="{{user.ID}}">
+                          <i class="bi bi-pie-chart-fill"></i> Test Results
+                        </a>
+                      </div>
+                    </div>
+                  </span>
+                {{/if}}
+              </div>
+            </div>
+          </li>
+          {{/modules}}
+        </ol>
+      </div>
+    </td>
+  </tr>
+  {{/users}}
+</script>

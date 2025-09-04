@@ -1,0 +1,102 @@
+.iris-dashboard-nav {
+  margin: 10px 0px;
+}
+
+.user-modules-item ol {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+}
+.user-modules-item ol li {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+}
+.user-modules-item ol li .row {
+  background-color: #fbfbfc;
+  margin: 1px;
+  border-bottom: 1px solid #d9d9d9 !important;
+}
+
+.iris-dashboard-loader {
+  margin: auto;
+  border: 10px solid #eaf0f6;
+  border-radius: 50%;
+  border-top: 10px solid #CCC;
+  width: 50px;
+  height: 50px;
+  animation: spinner 1s linear infinite;
+}
+
+@keyframes spinner {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.id-table {
+  font-size: 0.9em;
+  border: none !important;
+}
+.id-table thead tr {
+  background-color: #f2e8f9;
+}
+.id-table td, .id-table th {
+  border: 1px solid #CCC !important;
+}
+
+.id-data-row a {
+  text-decoration: none !important;
+}
+
+#iris-dashboard-table tbody td {
+  position: relative;
+}
+
+.id-filter-box {
+  background-color: #f6f6f6;
+}
+.id-filter-box .id-inner {
+  padding: 10px 0px 10px 10px;
+}
+.id-filter-box .id-filter-check {
+  padding: 10px 0px;
+}
+.id-filter-box .id-filter-check label {
+  display: inline;
+}
+.id-filter-box .id-filter-check input {
+  margin: 5px;
+}
+
+.is-filter-block {
+  background-color: #f2e8f9;
+}
+
+.iris-dashboard-status-completed {
+  color: green;
+  font-weight: bold;
+}
+
+.iris-dashboard-status-not-started {
+  color: red;
+  font-weight: bold;
+}
+
+.iris-dashboard-status-in-progress {
+  color: rgb(124, 138, 0);
+  font-weight: bold;
+}
+
+.iris-dashboard-score {
+  color: green;
+  font-weight: bold;
+}
+
+.expand-group-data {
+  position: absolute;
+  right: 20px;
+  text-decoration: none !important;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,294 @@
+$base-color: #f2e8f9;
+$wild-sand: #f6f6f6;
+$white: #ffffff;
+$silver: #cccccc;
+$medium-purple: #7861e1;
+$dusty-gray: #999999;
+$apple: #48aa3e;
+$yellow-sea: #fab007;
+
+.id-quiz-overall-stats{
+  color:#333333;
+  text-decoration:none !important;
+}
+.iris-dashboard-enabled.ast-separate-container {
+  background-color: $white;
+
+  .ast-article-single {
+    padding: 0;
+  }
+}
+
+.iris-dashboard-nav {
+  margin: 10px 0px;
+}
+
+a.btn {
+  text-decoration: none !important
+} 
+
+.id-navbar-top {
+  padding: 0;
+  margin-bottom: 10px;
+
+  a {
+    text-decoration: none !important;
+    font-weight: bold;
+
+    &:focus {
+      color: $white;
+    }
+  }
+
+  input {
+    background-color: $white;
+  }
+}
+
+.iris-dashboard-loader {
+    margin: auto;
+    border: 10px solid #eaf0f6;
+    border-radius: 50%;
+    border-top: 10px solid $silver;
+    width: 50px;
+    height: 50px;
+    animation: spinner 1s linear infinite;
+}
+  
+@keyframes spinner {
+  0%  { transform: rotate(0deg); }
+  100%  { transform: rotate(360deg); }
+}
+
+.id-table {
+  font-size: .9em;
+  border: none !important;
+
+  thead tr {
+    background-color: $base-color
+  }
+  td, th {
+    border: 1px solid $silver !important;
+  }
+}
+
+.id-data-row {
+  a {
+    text-decoration: none !important;
+  }
+}
+
+#iris-dashboard-table {
+  tbody {
+    td {
+      position: relative;
+      font-size: 14px;
+    }
+
+    > tr td {
+      background-color: $base-color !important;
+      border-color: $medium-purple !important;
+      box-shadow: none;
+    }
+
+    > tr:nth-child(odd) td {
+      border-bottom-width: 3px !important;
+    }
+  }
+
+  .id-data-row-content {
+    td {
+      padding: 0;
+    }
+  
+    .user-modules-item {
+      ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        
+        li {
+          margin: 0;
+          padding: 0;
+          list-style: none;
+          line-height: 20px;
+  
+          &:nth-child(odd) {
+            background: $wild-sand;
+          }
+          &:nth-child(even) {
+            background: $white;
+          }
+    
+          .row {
+            margin: 1px;
+
+            > * {
+              line-height: 20px;
+              padding: 8px;
+            }
+          }
+        }
+      }
+    }
+  }
+} 
+
+.id-filter-box {
+  background-color: $wild-sand;
+  border-top: solid 3px $medium-purple;
+  border-bottom: solid 3px $medium-purple;
+
+  input[type=text] {
+    border-radius: .375rem;
+    background-color: $white;
+  }
+  
+  .id-inner {
+    padding: 20px;
+
+    &:not(:first-child) {
+      padding-top: 0;
+    }
+
+    label:not(:first-child) {
+      margin-top: 10px;
+    }
+  }
+
+  .id-filter-check {
+    padding: 5px 0px;
+
+    label {
+      padding-left: 25px;
+      display: block;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    input {
+      margin: 5px 12px 5px -25px;
+    }
+  }
+
+
+  .accordion {
+    h2 {
+      margin-bottom: 0 !important;
+      font-weight: 700;
+    }
+
+    button {
+      &:focus, &:hover {
+        background-color: $base-color;
+      }
+    }
+
+    .id-inner {
+      padding: 0;
+    }
+
+    .accordion-button {
+      padding: 0.5rem 1.25rem;
+      background-color: $base-color;
+      border-radius: 0 !important;
+
+      &:focus, &:hover {
+        box-shadow: none;
+        color: inherit;
+      }
+    }
+
+    .accordion-collapse {
+      background-color: $wild-sand;
+    }
+
+    .accordion-item {
+      border-radius: 0;
+
+      > .accordion-header .accordion-button {
+        border-radius: 0;
+      }
+    }
+
+  }
+}
+
+.iris-dashboard-status-completed {
+  color: $apple;
+  font-weight: 600;
+}
+
+.iris-dashboard-status-not-started {
+  color: $dusty-gray;
+  font-weight: 600;
+}
+
+.iris-dashboard-status-in-progress {
+  color: $yellow-sea;
+  font-weight: 600;
+}
+
+.iris-dashboard-score {
+  color: $apple;
+  font-weight: 600;
+}
+
+.expand-group-data {
+  position: absolute;
+  right: 20px;
+  text-decoration:none !important;
+}
+
+.user-progress {
+  display: inline-flex;
+  right: 65px;
+  position: absolute;
+
+  .module-status {
+    display: inline-flex;
+    margin-right: 10px;
+    font-weight: 700;
+    align-items: center;
+    width: 40px;
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    &.not-started i {
+      background-image: url('../../assets/images/not-started.png');
+      background-size: contain;
+    }
+  
+    &.in-progress i {
+      background-image: url('../../assets/images/in-progress.png');
+      background-size: contain;
+    }
+  
+    &.completed i {
+      background-image: url('../../assets/images/completed.png');
+      background-size: contain;
+    }
+
+    i {
+      height: 20px;
+      width: 20px;
+      margin-right: 5px;
+    }
+  }
+}
+
+.id-school-heading {
+  .user-progress {
+    position: relative;
+    right: inherit;
+    justify-content: flex-end;
+    display: flex;
+
+    .module-status {
+      width: inherit;
+    }
+  }
+}
